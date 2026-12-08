@@ -1,4 +1,4 @@
-"""Office joke entry: print the line to /output/entry.txt for the judge."""
+"""Office joke entry: write the line to /output/entry.txt for the judge."""
 
 import os
 
